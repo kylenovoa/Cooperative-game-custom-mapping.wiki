@@ -4,3 +4,6 @@ Welcome to the Cooperative-game-custom-mapping wiki!
 balance them around having certain weapons
 
 goals for now are just get a good understanding of DOOMBUILDER and how to compile maps into a megawad
+
+1/27 
+added entryway of map 1 into first room
