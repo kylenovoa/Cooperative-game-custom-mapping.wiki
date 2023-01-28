@@ -7,3 +7,6 @@ goals for now are just get a good understanding of DOOMBUILDER and how to compil
 
 1/27 
 added entryway of map 1 into first room
+
+1/28 
+worked map 01 to half completion, Anthony started on map02
