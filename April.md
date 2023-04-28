@@ -2,3 +2,7 @@
 
 4/25 
 fixed scripting for map 01, relearned basic script commands , expanded the basics of map01
+
+4/28 
+
+finished the majority of map01, only needs revisions to the early areas textures 
