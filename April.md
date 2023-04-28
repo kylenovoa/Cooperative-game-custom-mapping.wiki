@@ -3,6 +3,11 @@
 4/25 
 fixed scripting for map 01, relearned basic script commands , expanded the basics of map01
 
-4/28 
+4/27
 
 finished the majority of map01, only needs revisions to the early areas textures 
+
+4/28
+
+finished Map01! fixed infiltrate to have the functioning script to lower tower with blue skull when the cyberdemon dies
+
